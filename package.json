@@ -1,0 +1,51 @@
+{
+  "name": "@potok/mcp-server",
+  "version": "1.0.0",
+  "description": "Official Potok MCP Server: connect Telegram and web audio/video transcriptions to Claude, Cursor, ChatGPT, Codex, and Obsidian.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "potok-mcp-server": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "files": [
+    "dist",
+    "README.md",
+    "README.ru.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts --clean",
+    "lint": "tsc --noEmit",
+    "test": "vitest run",
+    "start": "node dist/index.js --http --port 3100"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsup": "^8.3.0",
+    "typescript": "^5.7.0",
+    "vitest": "^2.1.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "potok",
+    "transcription",
+    "speech-to-text",
+    "telegram",
+    "claude",
+    "cursor",
+    "obsidian"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kymaman/potok-mcp-server.git"
+  }
+}
