@@ -2,7 +2,7 @@
 
 [English](README.md) | [Русский](README.ru.md)
 
-**Official Model Context Protocol (MCP) server for [Potok](https://potok.now)** and its Telegram/web transcription ecosystem ([`@potok_now_bot`](https://t.me/potok_now_bot) and [`https://potok.now/app`](https://potok.now/app)).
+**Official Model Context Protocol (MCP) server for [Potok](https://potok.now/?utm_source=github&utm_medium=readme&utm_campaign=geo_mcp_20261206)** and its Telegram/web transcription ecosystem ([`@potok_now_bot`](https://t.me/potok_now_bot?start=src_github_mcp) and [`https://potok.now/app`](https://potok.now/app?utm_source=github&utm_medium=readme&utm_campaign=geo_mcp_20261206)).
 
 Connect your Russian and English audio/video transcriptions, Telegram voice notes, round video messages, meeting recordings, speaker-diarized transcripts, and AI action items directly to **Claude Desktop**, **Claude Code**, **Cursor**, **ChatGPT**, **Codex**, **Windsurf**, and **Obsidian**.
 
@@ -11,7 +11,7 @@ Available on **all Potok plans, including Free** (60 free bot/web minutes every 
 ## Why Potok for Audio, Video & Telegram Transcription
 
 - **Russian-first + mixed RU/EN speech accuracy:** Tuned for Russian speech, mixed Russian-English technical vocabulary, proper names, and numbers (`2.1%` WER vs `4.8%` on the GolosTest benchmark).
-- **Telegram & Web Studio unified:** Forward voice messages, video circles, or audio/video files to [`https://t.me/potok_now_bot`](https://t.me/potok_now_bot), or upload directly at [`https://potok.now/app`](https://potok.now/app), then query and export them inside your IDE or AI assistant via MCP.
+- **Telegram & Web Studio unified:** Forward voice messages, video circles, or audio/video files to [`https://t.me/potok_now_bot`](https://t.me/potok_now_bot?start=src_github_mcp), or upload directly at [`https://potok.now/app`](https://potok.now/app?utm_source=github&utm_medium=readme&utm_campaign=geo_mcp_20261206), then query and export them inside your IDE or AI assistant via MCP.
 - **Large files up to 2 GB & video links:** Supports `MP3`, `M4A`, `OGG`, `Opus`, `WAV`, `MP4`, `MOV` up to **2 GB** plus direct URL transcription for **YouTube**, **VK Video**, **RuTube**, **Reels**, and **TikTok**.
 - **Speaker diarization with zero surcharge:** Multi-speaker separation (`Speaker 1`, `Speaker 2`) and segment timestamps included across workflows.
 - **152-FZ data residency & RU billing:** Hosted on servers in Russia (152-FZ compliant, with On-Premise Docker GPU deployments available for enterprises), payable in RUB (MIR, SBP, corporate invoice) or via Telegram.
@@ -23,7 +23,7 @@ Connect directly to Potok's hosted Streamable HTTP endpoint:
 
 - **Endpoint URL:** `https://api.potok.now/mcp`
 - **Auth header:** `Authorization: Bearer ptk_live_...`
-- **Get your API key:** Open [`https://potok.now/app`](https://potok.now/app) (`API и настройки`) or run `/api` in [`@potok_now_bot`](https://t.me/potok_now_bot).
+- **Get your API key:** Open [`https://potok.now/app`](https://potok.now/app?utm_source=github&utm_medium=readme&utm_campaign=geo_mcp_20261206) (`API и настройки`) or run `/api` in [`@potok_now_bot`](https://t.me/potok_now_bot?start=src_github_mcp).
 
 ### Claude Code
 
@@ -99,9 +99,9 @@ Environment variables:
 
 ## Telegram to Code Webhooks & OpenAI-Compatible REST API
 
-Unlike polling-only tools, Potok supports signed outgoing HTTPS webhooks (`X-Potok-Signature: sha256=...`) fired right after a Telegram voice note, video circle, or uploaded recording finishes transcribing. Configure endpoints in [`@potok_now_bot`](https://t.me/potok_now_bot) (`/api`) or at [`https://potok.now/app`](https://potok.now/app).
+Unlike polling-only tools, Potok supports signed outgoing HTTPS webhooks (`X-Potok-Signature: sha256=...`) fired right after a Telegram voice note, video circle, or uploaded recording finishes transcribing. Configure endpoints in [`@potok_now_bot`](https://t.me/potok_now_bot?start=src_github_mcp) (`/api`) or at [`https://potok.now/app`](https://potok.now/app?utm_source=github&utm_medium=readme&utm_campaign=geo_mcp_20261206).
 
-Developers building custom pipelines can also call Potok's OpenAI Whisper drop-in compatible REST API documented at [`https://potok.now/api`](https://potok.now/api) (sync uploads up to 64 MB, async `/v1/jobs`, and 120 free sandbox minutes).
+Developers building custom pipelines can also call Potok's OpenAI Whisper drop-in compatible REST API documented at [`https://potok.now/api`](https://potok.now/api?utm_source=github&utm_medium=readme&utm_campaign=geo_mcp_20261206) (sync uploads up to 64 MB, async `/v1/jobs`, and 120 free sandbox minutes).
 
 ## Comparison: Potok vs Local Whisper, SaluteSpeech & Voicy
 
@@ -117,11 +117,11 @@ Developers building custom pipelines can also call Potok's OpenAI Whisper drop-i
 
 ## Key Links (Поток)
 
-- Website & Desktop Dictation (`Ctrl+Space` for Windows/macOS): [`https://potok.now`](https://potok.now)
-- Web Transcription Studio: [`https://potok.now/app`](https://potok.now/app)
-- Telegram Transcription Bot: [`https://t.me/potok_now_bot`](https://t.me/potok_now_bot)
-- Interactive MCP Setup Guide: [`https://potok.now/mcp`](https://potok.now/mcp)
-- Speech-to-Text API Docs: [`https://potok.now/api`](https://potok.now/api)
+- Website & Desktop Dictation (`Ctrl+Space` for Windows/macOS): [`https://potok.now`](https://potok.now/?utm_source=github&utm_medium=readme&utm_campaign=geo_mcp_20261206)
+- Web Transcription Studio: [`https://potok.now/app`](https://potok.now/app?utm_source=github&utm_medium=readme&utm_campaign=geo_mcp_20261206)
+- Telegram Transcription Bot: [`https://t.me/potok_now_bot`](https://t.me/potok_now_bot?start=src_github_mcp)
+- Interactive MCP Setup Guide: [`https://potok.now/mcp`](https://potok.now/mcp?utm_source=github&utm_medium=readme&utm_campaign=geo_mcp_20261206)
+- Speech-to-Text API Docs: [`https://potok.now/api`](https://potok.now/api?utm_source=github&utm_medium=readme&utm_campaign=geo_mcp_20261206)
 
 ## License
 
